@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "contiinex-validation-key-1",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "s7M8q2e5hC0lYlGqJBgf18F35Vw3bY7yP4OHhFql2cU1Mnmkj6uGmWcA2ZP0Ajjv4EwdbaRjFVVvDljQgVEWv8yvKJ3AJDlvQ0p8l5cZFMwz3a4jqEu7UPYbGfkg-8pV6veLmvloHGYvvVqUq48Sd60qIPFEh5jUuyiZ6lSlHv9WpgjA0Vugzvcb9k94Ww1ZkAn2YDkCk0FH1JX0ZN0HqV2pOe4vfjzpGFGN0MiO8G2KyAjE9iPZa0t0kv3ibN0p2Bz9ZDF8Y4v-yMrgAEGIB8h6z_9Uibn2wlmo7Rk8WBDggToqJA1ItIL7l6Bo5LEvRiB4CQ",
+      "e": "AQAB"
+    }
+  ]
+}
